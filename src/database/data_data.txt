@@ -1,0 +1,11 @@
+┏━ボ `DATA PRICE` ボ━━
+┣➤ 1 GB : 7k
+┣➤ 2 GB : 12k
+┣➤ 5 GB : 22k
+┣➤ 10 GB : 40k
+┣➤ 25 GB : 50k
+┣➤ 35 GB : 60k
+┣➤ 40 GB : 80k
+┣➤ 50 GB : 99k
+┗━━━━━━━━━━━━━━━━━━━━
+`Harga tersebut adalah harga RATA-RATA, Harga tiap provider dapat berbeda-beda`

@@ -1,0 +1,568 @@
+┏『`乂 ᴍ ᴀ ɪ ɴ - ᴍ ᴇ ɴ ᴜ 乂`』━⊱
+┣➤ *.imgmaker*
+┣➤ *.audiomaker*
+┣➤ *.bradimg*
+┣➤ *.brad*
+┣➤ *.chatai*
+┣➤ *.chatanime*
+┣➤ *.carianime*
+┣➤ *.cekkodam*
+┣➤ *.cekjodoh*
+┣➤ *.cekiq*
+┣➤ *.listgame*
+┣➤ *.liststiker*
+┣➤ *.listmember*
+┣➤ *.menu*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ɢ ʀ ᴏ ᴜ ᴘ - ᴍ ᴇ ɴ ᴜ 乂`』━⊱
+┣➤ *.grup*
+┣➤ *.makepolling*
+┣➤ *.view*
+┣➤ *.tagall*
+┣➤ *.hidetag*
+┣➤ *.visibeltag*
+┣➤ *.member*
+┣➤ *.listadmin*
+┣➤ *.linkgc*
+┣➤ *.time*
+┣➤ *.ppgc*
+┣➤ *.descgc*
+┣➤ *.namegc*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ꜱ ᴛ ɪ ᴋ ᴇ ʀ - ᴍ ᴇ ɴ ᴜ 乂`』━⊱
+┣➤ *.stiker*
+┣➤ *.stikeranim*
+┣➤ *.stikerteks*
+┣➤ *.stikerjmk*
+┣➤ *.stikerwowo*
+┣➤ *.stikerrandom*
+┣➤ *.stikerpp*
+┣➤ *.img2stiker*
+┣➤ *.teks2stiker*
+┣➤ *.vid2stiker*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ᴀ ᴅ ᴍ ɪ ɴ - ᴏ ɴ ʟ ʏ 乂`』━⊱
+┣➤ *.admin*
+┣➤ *.mute*
+┣➤ *.setwelcome*
+┣➤ *.setleave*
+┣➤ *.nolink*
+┣➤ *.notoxic*
+┣➤ *.nospam*
+┣➤ *.setppgroup*
+┣➤ *.delppgroup*
+┣➤ *.setnamegroup*
+┣➤ *.setdescgrpup*
+┣➤ *.editinfo*
+┣➤ *.add*
+┣➤ *.kick*
+┣➤ *.createadmin*
+┣➤ *.cabutadmin*
+┣➤ *.listadmin*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ɪ ꜱ ʟ ᴀ ᴍ ɪ - ᴍ ᴇ ɴ ᴜ 乂`』━⊱
+┣➤ *.islami*
+┣➤ *.kisahnabi*
+┣➤ *.asmaulhusna*
+┣➤ *.bacaansolat*
+┣➤ *.audiosurah*
+┣➤ *.ayatkursi*
+┣➤ *.doaharian*
+┣➤ *.niatsholat*
+┣➤ *.quotesislami*
+┣➤ *.alquran*
+┣➤ *.jadwalsholat*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ɪ ᴍ ᴀ ɢ ᴇ - ᴍ ᴇ ɴ ᴜ 乂`』━⊱
+┣➤ *.image*
+┣➤ *.imganim*
+┣➤ *.imgteks*
+┣➤ *.imgwowo*
+┣➤ *.imgrandom*
+┣➤ *.imgmeme*
+┣➤ *.imgestetik*
+┣➤ *.imgjmk*
+┣➤ *.s img*
+┣➤ *.imgmaker*
+┣➤ *.bradimg*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ᴠ ɪ ᴅ ɪ ᴏ - ᴍ ᴇ ɴ ᴜ 乂`』━⊱
+┣➤ *.vidio*
+┣➤ *.vidjj*
+┣➤ *.vidwowo*
+┣➤ *.vidrandom*
+┣➤ *.vidmeme*
+┣➤ *.videstetik*
+┣➤ *.vidjmk*
+┣➤ *.s vid*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ᴛ ᴏ ᴘ ᴜ ᴘ - ɢ ᴀ ᴍ ᴇ 乂`』━⊱
+┣➤ *.topup*
+┣➤ *.tpff*
+┣➤ *.tpml*
+┣➤ *.tppubg*
+┣➤ *.tprbx*
+┣➤ *.tpgshin*
+┣➤ *.tplol*
+┣➤ *.tphnkai*
+┣➤ *.tpvalo*
+┣➤ *.tphok*
+┣➤ *.tpzzz*
+┣➤ *.tpaov*
+┣➤ *.tpea*
+┣➤ *.tpafk*
+┣➤ *.tpvidio*
+┣➤ *.tpminecraft*
+┣➤ *.tpspsus*
+┣➤ *.tpcodm*
+┣➤ *.tpmladv*
+┣➤ *.tpmcgg*
+┣➤ *.tparenab*
+┣➤ *.tpblodstrk*
+┣➤ *.tpdeltaforc*
+┣➤ *.tpdeltaforc*
+┣➤ *.tpindus*
+┣➤ *.tpgarena*
+┣➤ *.tpgglvcr*
+┣➤ *.tpracingmstr*
+┣➤ *.tpundown*
+┣➤ *.tp8ball*
+┣➤ *.tpheavendmn*
+┣➤ *.tpdragonhtrs*
+┣➤ *.tpspeeddrft*
+┣➤ *.tpccrisisact*
+┣➤ *.tpzepeto*
+┣➤ *.tpfootbllmngr*
+┣➤ *.tpfrostwarr*
+┣➤ *.tpragnarogclsc*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ᴘ ᴜ ʟ ꜱ ᴀ - ᴘ ᴀ ᴋ ᴇ ᴛ ᴅ ᴛ 乂`』━⊱
+┣➤ *.pulsa*
+┣➤ *.data*
+┣➤ *.pulstri*
+┣➤ *.pulstelkom*
+┣➤ *.pulsindost*
+┣➤ *.pulsxl*
+┣➤ *.pulsim3*
+┣➤ *.pulsaxis*
+┣➤ *.pulssmartf*
+┣➤ *.pulsbyu*
+┣➤ *.dattri*
+┣➤ *.dattelkom*
+┣➤ *.datindost*
+┣➤ *.datxl*
+┣➤ *.datim3*
+┣➤ *.dataxis*
+┣➤ *.datsmartf*
+┣➤ *.datbyu*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ᴍ ᴜ ꜱ ɪ ᴋ 乂`』━⊱
+┣➤ *.msk*
+┣➤ *.carimsk*
+┣➤ *.carilirik*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ɢ ᴀ ᴍ ᴇ - ᴍ ᴇ ɴ ᴜ 乂`』━⊱
+┣➤ *.game*
+┣➤ *.sudoku*
+┣➤ *.ulartangga*
+┣➤ *.uno*
+┣➤ *.poker*
+┣➤ *.tord*
+┣➤ *.snack*
+┣➤ *.ludo*
+┣➤ *.pingpong*
+┣➤ *.tictactoe*
+┣➤ *.monopoli*
+┣➤ *.puzzle*
+┣➤ *.darts*
+┣➤ *.tennis*
+┣➤ *.pool*
+┣➤ *.mathgame*
+┣➤ *.popit*
+┣➤ *.rubix*
+┣➤ *.carrom*
+┣➤ *.hammerhit*
+┣➤ *.bowling*
+┣➤ *.checkers*
+┣➤ *.pinball*
+┣➤ *.minisoccer*
+┣➤ *.mancala*
+┣➤ *.dotsandboxes*
+┣➤ *.domino*
+┣➤ *.yesorno*
+┣➤ *.pizza*
+┣➤ *.glowit*
+┣➤ *.fiveo*
+┣➤ *.lazzergrrl*
+┣➤ *.islandroccer*
+┣➤ *.donutvsdonut*
+┣➤ *.tuggowar*
+┣➤ *.bowman*
+┣➤ *.minesweeper*
+┣➤ *.hexa*
+┣➤ *.unpuzzle*
+┣➤ *.pipeout*
+┣➤ *.rollup*
+┣➤ *.link*
+┣➤ *.beam*
+┣➤ *.emojipuzzle*
+┣➤ *.mahjong*
+┣➤ *.nutspuzzle*
+┣➤ *.masterofnumber*
+┣➤ *.yacht*
+┣➤ *.entropy*
+┣➤ *.get1000*
+┣➤ *.pixblock*
+┣➤ *.splotch*
+┣➤ *.orange*
+┣➤ *.black*
+┣➤ *.red*
+┣➤ *.nonogram*
+┣➤ *.xor*
+┣➤ *.sokoban*
+┣➤ *.redirect*
+┣➤ *.ruya*
+┣➤ *.baseball*
+┣➤ *.miniputt*
+┣➤ *.boxing*
+┣➤ *.volley*
+┣➤ *.punchers*
+┣➤ *.fourcolors*
+┣➤ *.kuja*
+┣➤ *.cubicrush*
+┣➤ *.dodgeball*
+┣➤ *.gengsters*
+┣➤ *.rollingballs*
+┣➤ *.whooo?*
+┣➤ *.bloxorz*
+┣➤ *.rotate*
+┣➤ *.glitch*
+┣➤ *.growmi*
+┣➤ *.green*
+┣➤ *.pollytrack*
+┣➤ *.rodha*
+┣➤ *.mirrorroom*
+┣➤ *.tilo*
+┣➤ *.monomove*
+┣➤ *.googlefeud*
+┣➤ *.jetrush*
+┣➤ *.countmasters*
+┣➤ *.wordguessr*
+┣➤ *.doodleroad*
+┣➤ *.marblerun*
+┣➤ *.driftboss*
+┣➤ *.replyrun*
+┣➤ *.openhouse*
+┣➤ *.layersrol*
+┣➤ *.smashkarts*
+┣➤ *.fragen*
+┣➤ *.sugarrush*
+┣➤ *.stickman*
+┣➤ *.skillwarz*
+┣➤ *.gulag*
+┣➤ *.takeactions*
+┣➤ *.furyfoot*
+┣➤ *.tunnel54*
+┣➤ *.gunsandmagic*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ᴄ ʜ ᴀ ᴛ - ᴀ ɴ ɪ ᴍ ᴇ 乂`』━⊱
+┣➤ *.chatanime*
+┣➤ *.noa*
+┣➤ *.shiroko*
+┣➤ *.hoshino*
+┣➤ *.yuuka*
+┣➤ *.hikari*
+┣➤ *.furina*
+┣➤ *.hutao*
+┣➤ *.klee*
+┣➤ *.miko*
+┣➤ *.lumine*
+┣➤ *.raiden*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ꜱ ᴇ ᴀ ʀ ᴄ ʜ - ᴀ ɴ ɪ ᴍ ᴇ 乂`』━⊱
+┣➤ *.anime*
+┣➤ *.carianime*
+┣➤ *.carigenre*
+┣➤ *.carifulleps*
+┣➤ *.carifulltrailer*
+┣➤ *.carifulldesc*
+┣➤ *.carifulldurasi*
+┣➤ *.caritgglrilis*
+┣➤ *.caritotaleps*
+┣➤ *.carikarakter*
+┣➤ *.caribanner*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ᴠ ɪ ᴅ - ᴅ ᴏ ᴡ ɴ ʟ ᴏ ᴀ ᴅ 乂`』━⊱
+┣➤ *.viddownload*
+┣➤ *.ig*
+┣➤ *.tiktok*
+┣➤ *.fb*
+┣➤ *.yt*
+┣➤ *.gdrive*
+┣➤ *.douyin*
+┣➤ *.dsnackvideo*
+┣➤ *.dcocofun*
+┣➤ *.dsoundcloud*
+┣➤ *.dthreads*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ɪ ᴍ ɢ - ᴅ ᴏ ᴡ ɴ ʟ ᴏ ᴀ ᴅ 乂`』━⊱
+┣➤ *.imgdownload*
+┣➤ *.imdtiktok*
+┣➤ *.imdpintrs*
+┣➤ *.imdig*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ᴄ ʜ ᴀ ɴ ɢ ᴇ - ʟ ᴀ ɴ ɢ  乂`』━⊱
+┣➤ *.toAbkhaz*
+┣➤ *.toAcehnese*
+┣➤ *.toAcholi*
+┣➤ *.toAfar*
+┣➤ *.toAfrikaans*
+┣➤ *.toAlbanian*
+┣➤ *.toAlur*
+┣➤ *.toAmharic*
+┣➤ *.toArabic*
+┣➤ *.toArmenian*
+┣➤ *.toAssamese*
+┣➤ *.toAvar*
+┣➤ *.toAwadhi*
+┣➤ *.toAymara*
+┣➤ *.toAzerbaijani*
+┣➤ *.toBalinese*
+┣➤ *.toBaluchi*
+┣➤ *.toBambara*
+┣➤ *.toBaoulé*
+┣➤ *.toBashkir*
+┣➤ *.toBasque*
+┣➤ *.toBatak Karo*
+┣➤ *.toBatak Simalungun*
+┣➤ *.toBatak Toba*
+┣➤ *.toBelarusian*
+┣➤ *.toBemba*
+┣➤ *.toBengali*
+┣➤ *.toBetawi*
+┣➤ *.toBhojpuri*
+┣➤ *.toBikol*
+┣➤ *.toBosnian*
+┣➤ *.toBreton*
+┣➤ *.toBulgarian*
+┣➤ *.toBuryat*
+┣➤ *.toCantonese*
+┣➤ *.toCatalan*
+┣➤ *.toCebuano*
+┣➤ *.toChamorro*
+┣➤ *.toChechen*
+┣➤ *.toChichewa*
+┣➤ *.toChinese (Simplified)*
+┣➤ *.toChinese (Traditional)*
+┣➤ *.toChuukese*
+┣➤ *.toChuvash*
+┣➤ *.toCorsican*
+┣➤ *.toCrimean Tatar (Cyrillic)*
+┣➤ *.toCrimean Tatar (Latin)*
+┣➤ *.toCroatian*
+┣➤ *.toCzech*
+┣➤ *.toDanish*
+┣➤ *.toDari*
+┣➤ *.toDhivehi*
+┣➤ *.toDinka*
+┣➤ *.toDogri*
+┣➤ *.toDombe*
+┣➤ *.toDutch*
+┣➤ *.toDyula*
+┣➤ *.toDzongkha*
+┣➤ *.toEnglish*
+┣➤ *.toEsperanto*
+┣➤ *.toEstonian*
+┣➤ *.toEwe*
+┣➤ *.toFaroese*
+┣➤ *.toFijian*
+┣➤ *.toFilipino*
+┣➤ *.toFinnish*
+┣➤ *.toFon*
+┣➤ *.toFrench*
+┣➤ *.toFrench (Canada)*
+┣➤ *.toFrisian*
+┣➤ *.toFriulian*
+┣➤ *.toFulani*
+┣➤ *.toGa*
+┣➤ *.toGalician*
+┣➤ *.toGeorgian*
+┣➤ *.toGerman*
+┣➤ *.toGreek*
+┣➤ *.toGuarani*
+┣➤ *.toGujarati*
+┣➤ *.toHaitian Creole*
+┣➤ *.toHakha Chin*
+┣➤ *.toHausa*
+┣➤ *.toHawaiian*
+┣➤ *.toHebrew*
+┣➤ *.toHebrew*
+┣➤ *.toHiligaynon*
+┣➤ *.toHindi*
+┣➤ *.toHmong*
+┣➤ *.toHungarian*
+┣➤ *.toHunsrik*
+┣➤ *.toIban*
+┣➤ *.toIcelandic*
+┣➤ *.toIgbo*
+┣➤ *.toIlocano*
+┣➤ *.toIndonesian*
+┣➤ *.toInuktut (Latin)*
+┣➤ *.toInuktut (Syllabics)*
+┣➤ *.toIrish*
+┣➤ *.toItalian*
+┣➤ *.toJamaican Patois*
+┣➤ *.toJapanese*
+┣➤ *.toJavanese*
+┣➤ *.toJingpo*
+┣➤ *.toKalaallisut*
+┣➤ *.toKannada*
+┣➤ *.toKanuri*
+┣➤ *.toKapampangan*
+┣➤ *.toKazakh*
+┣➤ *.toKhasi*
+┣➤ *.toKhmer*
+┣➤ *.toKiga*
+┣➤ *.toKikongo*
+┣➤ *.toKinyarwanda*
+┣➤ *.toKituba*
+┣➤ *.toKokborok*
+┣➤ *.toKomi*
+┣➤ *.toKonkani*
+┣➤ *.toKorean*
+┣➤ *.toKrio*
+┣➤ *.toKurdish (Kurmanji)*
+┣➤ *.toKurdish (Sorani)*
+┣➤ *.toKyrgyz*
+┣➤ *.toLao*
+┣➤ *.toLatgalian*
+┣➤ *.toLatin*
+┣➤ *.toLatvian*
+┣➤ *.toLigurian*
+┣➤ *.toLimburgish*
+┣➤ *.toLingala*
+┣➤ *.toLithuanian*
+┣➤ *.toLombard*
+┣➤ *.toLuganda*
+┣➤ *.toLuo*
+┣➤ *.toLuxembourgish*
+┣➤ *.toMacedonian*
+┣➤ *.toMadurese*
+┣➤ *.toMaithili*
+┣➤ *.toMakassar*
+┣➤ *.toMalagasy*
+┣➤ *.toMalay*
+┣➤ *.toMalay (Jawi)*
+┣➤ *.toMalayalam*
+┣➤ *.toMaltese*
+┣➤ *.toMam*
+┣➤ *.toManx*
+┣➤ *.toMaori*
+┣➤ *.toMarathi*
+┣➤ *.toMarshallese*
+┣➤ *.toMarwadi*
+┣➤ *.toMauritian Creole*
+┣➤ *.toMeadow Mari*
+┣➤ *.toMeiteilon (Manipuri)*
+┣➤ *.toMinang*
+┣➤ *.toMizo*
+┣➤ *.toMongolian*
+┣➤ *.toMyanmar (Burmese)*
+┣➤ *.toNahuatl (Eastern Huasteca)*
+┣➤ *.toNdau*
+┣➤ *.toNdebele (South)*
+┣➤ *.toNepalbhasa (Newari)*
+┣➤ *.toNepali*
+┣➤ *.toNKo*
+┣➤ *.toNorwegian*
+┣➤ *.toNuer*
+┣➤ *.toOccitan*
+┣➤ *.toOdia (Oriya)*
+┣➤ *.toOromo*
+┣➤ *.toOssetian*
+┣➤ *.toPangasinan*
+┣➤ *.toPapiamento*
+┣➤ *.toPashto*
+┣➤ *.toPersian*
+┣➤ *.toPolish*
+┣➤ *.toPortuguese (Brazil)*
+┣➤ *.toPortuguese (Portugal)*
+┣➤ *.toPunjabi (Gurmukhi)*
+┣➤ *.toPunjabi (Shahmukhi)*
+┣➤ *.toQuechua*
+┣➤ *.toQʼeqchiʼ*
+┣➤ *.toRomani*
+┣➤ *.toRomanian*
+┣➤ *.toRundi*
+┣➤ *.toRussian*
+┣➤ *.toSami (North)*
+┣➤ *.toSamoan*
+┣➤ *.toSango*
+┣➤ *.toSanskrit*
+┣➤ *.toSantali (Latin)*
+┣➤ *.toSantali (Ol Chiki)*
+┣➤ *.toScots Gaelic*
+┣➤ *.toSepedi*
+┣➤ *.toSerbian*
+┣➤ *.toSesotho*
+┣➤ *.toSeychellois Creole*
+┣➤ *.toShan*
+┣➤ *.toShona*
+┣➤ *.toSicilian*
+┣➤ *.toSilesian*
+┣➤ *.toSindhi*
+┣➤ *.toSinhala*
+┣➤ *.toSlovak*
+┣➤ *.toSlovenian*
+┣➤ *.toSomali*
+┣➤ *.toSpanish*
+┣➤ *.toSundanese*
+┣➤ *.toSusu*
+┣➤ *.toSwahili*
+┣➤ *.toSwati*
+┣➤ *.toSwedish*
+┣➤ *.toTahitian*
+┣➤ *.toTajik*
+┣➤ *.toTamazight*
+┣➤ *.toTamazight (Tifinagh)*
+┣➤ *.toTamil*
+┣➤ *.toTatar*
+┣➤ *.toTelugu*
+┣➤ *.toTetum*
+┣➤ *.toThai*
+┣➤ *.toTibetan*
+┣➤ *.toTigrinya*
+┣➤ *.toTiv*
+┣➤ *.toTok Pisin*
+┣➤ *.toTongan*
+┣➤ *.toTshiluba*
+┣➤ *.toTsonga*
+┣➤ *.toTswana*
+┣➤ *.toTulu*
+┣➤ *.toTumbuka*
+┣➤ *.toTurkish*
+┣➤ *.toTurkmen*
+┣➤ *.toTuvan*
+┣➤ *.toTwi*
+┣➤ *.toUdmurt*
+┣➤ *.toUkrainian*
+┣➤ *.toUrdu*
+┣➤ *.toUyghur*
+┣➤ *.toUzbek*
+┣➤ *.toVenda*
+┣➤ *.toVenetian*
+┣➤ *.toVietnamese*
+┣➤ *.toWaray*
+┣➤ *.toWelsh*
+┣➤ *.toWolof*
+┣➤ *.toXhosa*
+┣➤ *.toYakut*
+┣➤ *.toYiddish*
+┣➤ *.toYoruba*
+┣➤ *.toYucatec Maya*
+┣➤ *.toZapotec*
+┣➤ *.toZulu*
+┗━━━━━━━━━━━━━━━━⊱
+┏『`乂 ᴄ ᴏ ᴍ ᴍ ɪ ɴ ɢ - ꜱ ᴏ ᴏ ɴ 乂`』━⊱
+┣➤ ━ ᴍ ᴘ 3 - ᴅ ᴏ ᴡ ɴ ʟ ᴏ ᴀ ᴅ ━
+┗━━━━━━━━━━━━━━━━⊱

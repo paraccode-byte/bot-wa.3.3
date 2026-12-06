@@ -1,0 +1,2218 @@
+[
+  {
+    "text": "𝙈𝘼𝙄𝙉 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "MAIN - MENU",
+        "rows": [
+          {
+            "title": ".imgmaker",
+            "id": ""
+          },
+          {
+            "title": ".audiomaker",
+            "id": ""
+          },
+          {
+            "title": ".bradimg",
+            "id": ""
+          },
+          {
+            "title": ".brat",
+            "id": ""
+          },
+          {
+            "title": ".iqc",
+            "id": ""
+          },
+          {
+            "title": ".chatanime",
+            "id": ""
+          },
+          {
+            "title": ".carianime",
+            "id": ""
+          },
+          {
+            "title": ".cekkodam",
+            "id": ""
+          },
+          {
+            "title": ".cekjodoh",
+            "id": ""
+          },
+          {
+            "title": ".cekiq",
+            "id": ""
+          },
+          {
+            "title": ".listgame",
+            "id": ""
+          },
+          {
+            "title": ".liststiker",
+            "id": ""
+          },
+          {
+            "title": ".listmember",
+            "id": ""
+          },
+          {
+            "title": ".menu",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝙂𝙍𝙊𝙐𝙋 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "GROUP - MENU",
+        "rows": [
+          {
+            "title": ".swgc",
+            "id": ""
+          },
+          {
+            "title": ".view",
+            "id": ""
+          },
+          {
+            "title": ".tagall",
+            "id": ""
+          },
+          {
+            "title": ".hidetag",
+            "id": ""
+          },
+          {
+            "title": ".listadmin",
+            "id": ""
+          },
+          {
+            "title": ".linkgc",
+            "id": ""
+          },
+          {
+            "title": ".time",
+            "id": ""
+          },
+          {
+            "title": ".rpp",
+            "id": ""
+          },
+          {
+            "title": ".descgc",
+            "id": ""
+          },
+          {
+            "title": ".namegc",
+            "id": ""
+          },
+          {
+            "title": ".love",
+            "id": ""
+          },
+          {
+            "title": ".makepolling",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝙎𝙏𝙄𝘾𝙆𝙀𝙍 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "RANDOM - STICKER",
+        "rows": [
+          {
+            "title": ".stiker",
+            "id": ""
+          },
+          {
+            "title": ".stikeranim",
+            "id": ""
+          },
+          {
+            "title": ".stikerteks",
+            "id": ""
+          },
+          {
+            "title": ".stikerjmk",
+            "id": ""
+          },
+          {
+            "title": ".stikerwowo",
+            "id": ""
+          },
+          {
+            "title": ".stikerrandom",
+            "id": ""
+          }
+        ]
+      },
+      {
+        "title": "CREATE - STICKER",
+        "rows": [
+          {
+            "title": ".spp",
+            "id": ""
+          },
+          {
+            "title": ".s img",
+            "id": ""
+          },
+          {
+            "title": ".brat",
+            "id": ""
+          },
+          {
+            "title": ".s vid",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝘼𝘿𝙈𝙄𝙉 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "ADMIN - ONLY",
+        "rows": [
+          {
+            "title": ".admin",
+            "id": ""
+          },
+          {
+            "title": ".mute",
+            "id": ""
+          },
+          {
+            "title": ".setwelcome",
+            "id": ""
+          },
+          {
+            "title": ".setleave",
+            "id": ""
+          },
+          {
+            "title": ".nolink",
+            "id": ""
+          },
+          {
+            "title": ".notoxic",
+            "id": ""
+          },
+          {
+            "title": ".nospam",
+            "id": ""
+          },
+          {
+            "title": ".ppgc",
+            "id": ""
+          },
+          {
+            "title": ".delpp",
+            "id": ""
+          },
+          {
+            "title": ".namegc",
+            "id": ""
+          },
+          {
+            "title": ".editinfo",
+            "id": ""
+          },
+          {
+            "title": ".add",
+            "id": ""
+          },
+          {
+            "title": ".kick",
+            "id": ""
+          },
+          {
+            "title": ".createadmin",
+            "id": ""
+          },
+          {
+            "title": ".cabutadmin",
+            "id": ""
+          },
+          {
+            "title": ".listadmin",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝙄𝙎𝙇𝘼𝙈𝙄 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "ISLAMI - MENU",
+        "rows": [
+          {
+            "title": ".islami",
+            "id": ""
+          },
+          {
+            "title": ".kisahnabi",
+            "id": ""
+          },
+          {
+            "title": ".asmaulhusna",
+            "id": ""
+          },
+          {
+            "title": ".bacaansolat",
+            "id": ""
+          },
+          {
+            "title": ".audiosurah",
+            "id": ""
+          },
+          {
+            "title": ".ayatkursi",
+            "id": ""
+          },
+          {
+            "title": ".doaharian",
+            "id": ""
+          },
+          {
+            "title": ".niatsholat",
+            "id": ""
+          },
+          {
+            "title": ".quotesislami",
+            "id": ""
+          },
+          {
+            "title": ".alquran",
+            "id": ""
+          },
+          {
+            "title": ".jadwalsholat",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝙄𝙈𝘼𝙂𝙀 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "IMAGE - MENU",
+        "rows": [
+          {
+            "title": ".image",
+            "id": ""
+          },
+          {
+            "title": ".imganim",
+            "id": ""
+          },
+          {
+            "title": ".imgteks",
+            "id": ""
+          },
+          {
+            "title": ".imgwowo",
+            "id": ""
+          },
+          {
+            "title": ".imgrandom",
+            "id": ""
+          },
+          {
+            "title": ".imgmeme",
+            "id": ""
+          },
+          {
+            "title": ".imgestetik",
+            "id": ""
+          },
+          {
+            "title": ".imgjmk",
+            "id": ""
+          },
+          {
+            "title": ".s img",
+            "id": ""
+          },
+          {
+            "title": ".imgmaker",
+            "id": ""
+          },
+          {
+            "title": ".bradimg",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝙑𝙄𝘿𝙀𝙊 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "VIDEO - MENU",
+        "rows": [
+          {
+            "title": ".vidio",
+            "id": ""
+          },
+          {
+            "title": ".vidjj",
+            "id": ""
+          },
+          {
+            "title": ".vidwowo",
+            "id": ""
+          },
+          {
+            "title": ".vidrandom",
+            "id": ""
+          },
+          {
+            "title": ".vidmeme",
+            "id": ""
+          },
+          {
+            "title": ".videstetik",
+            "id": ""
+          },
+          {
+            "title": ".vidjmk",
+            "id": ""
+          },
+          {
+            "title": ".s vid",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝙏𝙊𝙋 𝙐𝙋 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "TOP UP - MENU",
+        "rows": [
+          {
+            "title": ".topup",
+            "id": ""
+          },
+          {
+            "title": ".tpff",
+            "id": ""
+          },
+          {
+            "title": ".tpml",
+            "id": ""
+          },
+          {
+            "title": ".tppubg",
+            "id": ""
+          },
+          {
+            "title": ".tprbx",
+            "id": ""
+          },
+          {
+            "title": ".tpgshin",
+            "id": ""
+          },
+          {
+            "title": ".tplol",
+            "id": ""
+          },
+          {
+            "title": ".tphnkai",
+            "id": ""
+          },
+          {
+            "title": ".tphok",
+            "id": ""
+          },
+          {
+            "title": ".tpcodm",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝙋𝙐𝙇𝙎𝘼 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "PULSA - MENU",
+        "rows": [
+          {
+            "title": ".pulsa",
+            "id": ""
+          },
+          {
+            "title": ".data",
+            "id": ""
+          },
+          {
+            "title": ".pulstri",
+            "id": ""
+          },
+          {
+            "title": ".pulstelkom",
+            "id": ""
+          },
+          {
+            "title": ".pulsindost",
+            "id": ""
+          },
+          {
+            "title": ".pulsxl",
+            "id": ""
+          },
+          {
+            "title": ".pulsim3",
+            "id": ""
+          },
+          {
+            "title": ".pulsaxis",
+            "id": ""
+          },
+          {
+            "title": ".pulssmartf",
+            "id": ""
+          },
+          {
+            "title": ".pulsbyu",
+            "id": ""
+          }
+        ]
+      },
+      {
+        "title": "PAKET DATA - MENU",
+        "rows": [
+          {
+            "title": ".dattri",
+            "id": ""
+          },
+          {
+            "title": ".dattelkom",
+            "id": ""
+          },
+          {
+            "title": ".datindost",
+            "id": ""
+          },
+          {
+            "title": ".datxl",
+            "id": ""
+          },
+          {
+            "title": ".datim3",
+            "id": ""
+          },
+          {
+            "title": ".dataxis",
+            "id": ""
+          },
+          {
+            "title": ".datsmartf",
+            "id": ""
+          },
+          {
+            "title": ".datbyu",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝙈𝙐𝙎𝙄𝙆 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "MUSIK - MENU",
+        "rows": [
+          {
+            "title": ".msk",
+            "id": ""
+          },
+          {
+            "title": ".carimsk",
+            "id": ""
+          },
+          {
+            "title": ".carilirik",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝙂𝘼𝙈𝙀 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "GAME - MENU",
+        "rows": [
+          {
+            "title": ".game",
+            "id": ""
+          },
+          {
+            "title": ".sudoku",
+            "id": ""
+          },
+          {
+            "title": ".ulartangga",
+            "id": ""
+          },
+          {
+            "title": ".uno",
+            "id": ""
+          },
+          {
+            "title": ".poker",
+            "id": ""
+          },
+          {
+            "title": ".tord",
+            "id": ""
+          },
+          {
+            "title": ".snack",
+            "id": ""
+          },
+          {
+            "title": ".ludo",
+            "id": ""
+          },
+          {
+            "title": ".pingpong",
+            "id": ""
+          },
+          {
+            "title": ".tictactoe",
+            "id": ""
+          },
+          {
+            "title": ".monopoli",
+            "id": ""
+          },
+          {
+            "title": ".puzzle",
+            "id": ""
+          },
+          {
+            "title": ".darts",
+            "id": ""
+          },
+          {
+            "title": ".tennis",
+            "id": ""
+          },
+          {
+            "title": ".pool",
+            "id": ""
+          },
+          {
+            "title": ".mathgame",
+            "id": ""
+          },
+          {
+            "title": ".popit",
+            "id": ""
+          },
+          {
+            "title": ".rubix",
+            "id": ""
+          },
+          {
+            "title": ".carrom",
+            "id": ""
+          },
+          {
+            "title": ".hammerhit",
+            "id": ""
+          },
+          {
+            "title": ".bowling",
+            "id": ""
+          },
+          {
+            "title": ".checkers",
+            "id": ""
+          },
+          {
+            "title": ".pinball",
+            "id": ""
+          },
+          {
+            "title": ".minisoccer",
+            "id": ""
+          },
+          {
+            "title": ".mancala",
+            "id": ""
+          },
+          {
+            "title": ".dotsandboxes",
+            "id": ""
+          },
+          {
+            "title": ".domino",
+            "id": ""
+          },
+          {
+            "title": ".yesorno",
+            "id": ""
+          },
+          {
+            "title": ".pizza",
+            "id": ""
+          },
+          {
+            "title": ".glowit",
+            "id": ""
+          },
+          {
+            "title": ".fiveo",
+            "id": ""
+          },
+          {
+            "title": ".lazzergrrl",
+            "id": ""
+          },
+          {
+            "title": ".islandroccer",
+            "id": ""
+          },
+          {
+            "title": ".donutvsdonut",
+            "id": ""
+          },
+          {
+            "title": ".tuggowar",
+            "id": ""
+          },
+          {
+            "title": ".bowman",
+            "id": ""
+          },
+          {
+            "title": ".minesweeper",
+            "id": ""
+          },
+          {
+            "title": ".hexa",
+            "id": ""
+          },
+          {
+            "title": ".unpuzzle",
+            "id": ""
+          },
+          {
+            "title": ".pipeout",
+            "id": ""
+          },
+          {
+            "title": ".rollup",
+            "id": ""
+          },
+          {
+            "title": ".link",
+            "id": ""
+          },
+          {
+            "title": ".beam",
+            "id": ""
+          },
+          {
+            "title": ".emojipuzzle",
+            "id": ""
+          },
+          {
+            "title": ".mahjong",
+            "id": ""
+          },
+          {
+            "title": ".nutspuzzle",
+            "id": ""
+          },
+          {
+            "title": ".masterofnumber",
+            "id": ""
+          },
+          {
+            "title": ".yacht",
+            "id": ""
+          },
+          {
+            "title": ".entropy",
+            "id": ""
+          },
+          {
+            "title": ".get1000",
+            "id": ""
+          },
+          {
+            "title": ".pixblock",
+            "id": ""
+          },
+          {
+            "title": ".splotch",
+            "id": ""
+          },
+          {
+            "title": ".orange",
+            "id": ""
+          },
+          {
+            "title": ".black",
+            "id": ""
+          },
+          {
+            "title": ".red",
+            "id": ""
+          },
+          {
+            "title": ".nonogram",
+            "id": ""
+          },
+          {
+            "title": ".xor",
+            "id": ""
+          },
+          {
+            "title": ".sokoban",
+            "id": ""
+          },
+          {
+            "title": ".redirect",
+            "id": ""
+          },
+          {
+            "title": ".ruya",
+            "id": ""
+          },
+          {
+            "title": ".baseball",
+            "id": ""
+          },
+          {
+            "title": ".miniputt",
+            "id": ""
+          },
+          {
+            "title": ".boxing",
+            "id": ""
+          },
+          {
+            "title": ".volley",
+            "id": ""
+          },
+          {
+            "title": ".punchers",
+            "id": ""
+          },
+          {
+            "title": ".fourcolors",
+            "id": ""
+          },
+          {
+            "title": ".kuja",
+            "id": ""
+          },
+          {
+            "title": ".cubicrush",
+            "id": ""
+          },
+          {
+            "title": ".dodgeball",
+            "id": ""
+          },
+          {
+            "title": ".gengsters",
+            "id": ""
+          },
+          {
+            "title": ".rollingballs",
+            "id": ""
+          },
+          {
+            "title": ".whooo?",
+            "id": ""
+          },
+          {
+            "title": ".bloxorz",
+            "id": ""
+          },
+          {
+            "title": ".rotate",
+            "id": ""
+          },
+          {
+            "title": ".glitch",
+            "id": ""
+          },
+          {
+            "title": ".growmi",
+            "id": ""
+          },
+          {
+            "title": ".green",
+            "id": ""
+          },
+          {
+            "title": ".pollytrack",
+            "id": ""
+          },
+          {
+            "title": ".rodha",
+            "id": ""
+          },
+          {
+            "title": ".mirrorroom",
+            "id": ""
+          },
+          {
+            "title": ".tilo",
+            "id": ""
+          },
+          {
+            "title": ".monomove",
+            "id": ""
+          },
+          {
+            "title": ".googlefeud",
+            "id": ""
+          },
+          {
+            "title": ".jetrush",
+            "id": ""
+          },
+          {
+            "title": ".countmasters",
+            "id": ""
+          },
+          {
+            "title": ".wordguessr",
+            "id": ""
+          },
+          {
+            "title": ".doodleroad",
+            "id": ""
+          },
+          {
+            "title": ".marblerun",
+            "id": ""
+          },
+          {
+            "title": ".driftboss",
+            "id": ""
+          },
+          {
+            "title": ".replyrun",
+            "id": ""
+          },
+          {
+            "title": ".openhouse",
+            "id": ""
+          },
+          {
+            "title": ".layersrol",
+            "id": ""
+          },
+          {
+            "title": ".smashkarts",
+            "id": ""
+          },
+          {
+            "title": ".fragen",
+            "id": ""
+          },
+          {
+            "title": ".sugarrush",
+            "id": ""
+          },
+          {
+            "title": ".stickman",
+            "id": ""
+          },
+          {
+            "title": ".skillwarz",
+            "id": ""
+          },
+          {
+            "title": ".gulag",
+            "id": ""
+          },
+          {
+            "title": ".takeactions",
+            "id": ""
+          },
+          {
+            "title": ".furyfoot",
+            "id": ""
+          },
+          {
+            "title": ".tunnel54",
+            "id": ""
+          },
+          {
+            "title": ".gunsandmagic",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝘾𝙃𝘼𝙏 𝘼𝙉𝙄𝙈𝙀 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "CHAT ANIME - MENU",
+        "rows": [
+          {
+            "title": ".chatanime",
+            "id": ""
+          },
+          {
+            "title": ".noa",
+            "id": ""
+          },
+          {
+            "title": ".shiroko",
+            "id": ""
+          },
+          {
+            "title": ".hoshino",
+            "id": ""
+          },
+          {
+            "title": ".yuuka",
+            "id": ""
+          },
+          {
+            "title": ".hikari",
+            "id": ""
+          },
+          {
+            "title": ".furina",
+            "id": ""
+          },
+          {
+            "title": ".hutao",
+            "id": ""
+          },
+          {
+            "title": ".klee",
+            "id": ""
+          },
+          {
+            "title": ".miko",
+            "id": ""
+          },
+          {
+            "title": ".lumine",
+            "id": ""
+          },
+          {
+            "title": ".raiden",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝘾𝘼𝙍𝙄 𝘼𝙉𝙄𝙈𝙀 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "MUSIK - MENU",
+        "rows": [
+          {
+            "title": ".anime",
+            "id": ""
+          },
+          {
+            "title": ".carianime",
+            "id": ""
+          },
+          {
+            "title": ".carigenre",
+            "id": ""
+          },
+          {
+            "title": ".carifulleps",
+            "id": ""
+          },
+          {
+            "title": ".carifulltrailer",
+            "id": ""
+          },
+          {
+            "title": ".carifulldesc",
+            "id": ""
+          },
+          {
+            "title": ".carifulldurasi",
+            "id": ""
+          },
+          {
+            "title": ".caritgglrilis",
+            "id": ""
+          },
+          {
+            "title": ".caritotaleps",
+            "id": ""
+          },
+          {
+            "title": ".carikarakter",
+            "id": ""
+          },
+          {
+            "title": ".caribanner",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝘿𝙊𝙒𝙉𝙇𝙊𝘼𝘿 𝙑𝙄𝘿𝙀𝙊 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "DOWNLOAD VIDEO - MENU",
+        "rows": [
+          {
+            "title": ".viddownload",
+            "id": ""
+          },
+          {
+            "title": ".ig",
+            "id": ""
+          },
+          {
+            "title": ".tt",
+            "id": ""
+          },
+          {
+            "title": ".fb",
+            "id": ""
+          },
+          {
+            "title": ".yt",
+            "id": ""
+          },
+          {
+            "title": ".drive",
+            "id": ""
+          },
+          {
+            "title": ".douyin",
+            "id": ""
+          },
+          {
+            "title": ".snackvideo",
+            "id": ""
+          },
+          {
+            "title": ".spotify",
+            "id": ""
+          },
+          {
+            "title": ".capcut",
+            "id": ""
+          },
+          {
+            "title": ".threads",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝘿𝙊𝙒𝙉𝙇𝙊𝘼𝘿 𝙄𝙈𝘼𝙂𝙀 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "DOWNLOAD IMAGE - MENU",
+        "rows": [
+          {
+            "title": ".imgdownload",
+            "id": ""
+          },
+          {
+            "title": ".imdtiktok",
+            "id": ""
+          },
+          {
+            "title": ".imdpintrs",
+            "id": ""
+          },
+          {
+            "title": ".imdig",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝙏𝙊𝙋 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "TOP - MENU",
+        "rows": [
+          {
+            "title": ".top 5 love",
+            "id": ""
+          },
+          {
+            "title": ".top 5 nyebelin",
+            "id": ""
+          },
+          {
+            "title": ".top 5 sigma",
+            "id": ""
+          },
+          {
+            "title": ".top 5 kaya",
+            "id": ""
+          },
+          {
+            "title": ".top 5 laper",
+            "id": ""
+          },
+          {
+            "title": ".top 5 bot",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "𝙏𝙍𝘼𝙉𝙎𝙇𝘼𝙏𝙀 - 𝙈𝙀𝙉𝙐",
+    "sections": [
+      {
+        "title": "TRANSLATE - MENU",
+        "rows": [
+          {
+            "title": ".toEnglish",
+            "id": ""
+          },
+          {
+            "title": ".toJapanese",
+            "id": ""
+          },
+          {
+            "title": ".toGerman",
+            "id": ""
+          },
+          {
+            "title": ".toKorean",
+            "id": ""
+          },
+          {
+            "title": ".toSpanish",
+            "id": ""
+          },
+          {
+            "title": ".toArabic",
+            "id": ""
+          },
+          {
+            "title": ".toRussian",
+            "id": ""
+          },
+          {
+            "title": ".toIndonesian",
+            "id": ""
+          },
+          {
+            "title": ".toTurkish",
+            "id": ""
+          },
+          {
+            "title": ".toVietnamese",
+            "id": ""
+          },
+          {
+            "title": ".toItalian",
+            "id": ""
+          },
+          {
+            "title": ".toThai",
+            "id": ""
+          },
+          {
+            "title": ".toFrench",
+            "id": ""
+          },
+          {
+            "title": ".toChineseSimplified",
+            "id": ""
+          },
+          {
+            "title": ".toDutch",
+            "id": ""
+          },
+          {
+            "title": ".toPortugueseBrazil",
+            "id": ""
+          },
+          {
+            "title": ".toBengali",
+            "id": ""
+          },
+          {
+            "title": ".toUrdu",
+            "id": ""
+          },
+          {
+            "title": ".toPolish",
+            "id": ""
+          },
+          {
+            "title": ".toPersian",
+            "id": ""
+          },
+          {
+            "title": ".toMalay",
+            "id": ""
+          },
+          {
+            "title": ".toTelugu",
+            "id": ""
+          },
+          {
+            "title": ".toTamil",
+            "id": ""
+          },
+          {
+            "title": ".toMarathi",
+            "id": ""
+          },
+          {
+            "title": ".toPunjabiGurmukhi",
+            "id": ""
+          },
+          {
+            "title": ".toAbkhaz",
+            "id": ""
+          },
+          {
+            "title": ".toAcehnese",
+            "id": ""
+          },
+          {
+            "title": ".toHindi",
+            "id": ""
+          },
+          {
+            "title": ".toAcholi",
+            "id": ""
+          },
+          {
+            "title": ".toAfar",
+            "id": ""
+          },
+          {
+            "title": ".toAfrikaans",
+            "id": ""
+          },
+          {
+            "title": ".toAlbanian",
+            "id": ""
+          },
+          {
+            "title": ".toAlur",
+            "id": ""
+          },
+          {
+            "title": ".toAmharic",
+            "id": ""
+          },
+          {
+            "title": ".toArmenian",
+            "id": ""
+          },
+          {
+            "title": ".toAssamese",
+            "id": ""
+          },
+          {
+            "title": ".toAvar",
+            "id": ""
+          },
+          {
+            "title": ".toAwadhi",
+            "id": ""
+          },
+          {
+            "title": ".toAymara",
+            "id": ""
+          },
+          {
+            "title": ".toAzerbaijani",
+            "id": ""
+          },
+          {
+            "title": ".toBalinese",
+            "id": ""
+          },
+          {
+            "title": ".toBaluchi",
+            "id": ""
+          },
+          {
+            "title": ".toBambara",
+            "id": ""
+          },
+          {
+            "title": ".toBaoulé",
+            "id": ""
+          },
+          {
+            "title": ".toBashkir",
+            "id": ""
+          },
+          {
+            "title": ".toBasque",
+            "id": ""
+          },
+          {
+            "title": ".toBatakKaro",
+            "id": ""
+          },
+          {
+            "title": ".toBatakSimalungun",
+            "id": ""
+          },
+          {
+            "title": ".toBatakToba",
+            "id": ""
+          },
+          {
+            "title": ".toBelarusian",
+            "id": ""
+          },
+          {
+            "title": ".toBemba",
+            "id": ""
+          },
+          {
+            "title": ".toBetawi",
+            "id": ""
+          },
+          {
+            "title": ".toBhojpuri",
+            "id": ""
+          },
+          {
+            "title": ".toBikol",
+            "id": ""
+          },
+          {
+            "title": ".toBosnian",
+            "id": ""
+          },
+          {
+            "title": ".toBreton",
+            "id": ""
+          },
+          {
+            "title": ".toBulgarian",
+            "id": ""
+          },
+          {
+            "title": ".toBuryat",
+            "id": ""
+          },
+          {
+            "title": ".toCantonese",
+            "id": ""
+          },
+          {
+            "title": ".toCatalan",
+            "id": ""
+          },
+          {
+            "title": ".toCebuano",
+            "id": ""
+          },
+          {
+            "title": ".toChamorro",
+            "id": ""
+          },
+          {
+            "title": ".toChechen",
+            "id": ""
+          },
+          {
+            "title": ".toChichewa",
+            "id": ""
+          },
+          {
+            "title": ".toChineseTraditional",
+            "id": ""
+          },
+          {
+            "title": ".toChuukese",
+            "id": ""
+          },
+          {
+            "title": ".toChuvash",
+            "id": ""
+          },
+          {
+            "title": ".toCorsican",
+            "id": ""
+          },
+          {
+            "title": ".toCrimeanTatarCyrillic",
+            "id": ""
+          },
+          {
+            "title": ".toCrimeanTatarLatin",
+            "id": ""
+          },
+          {
+            "title": ".toCroatian",
+            "id": ""
+          },
+          {
+            "title": ".toCzech",
+            "id": ""
+          },
+          {
+            "title": ".toDanish",
+            "id": ""
+          },
+          {
+            "title": ".toDari",
+            "id": ""
+          },
+          {
+            "title": ".toDhivehi",
+            "id": ""
+          },
+          {
+            "title": ".toDinka",
+            "id": ""
+          },
+          {
+            "title": ".toDogri",
+            "id": ""
+          },
+          {
+            "title": ".toDombe",
+            "id": ""
+          },
+          {
+            "title": ".toDyula",
+            "id": ""
+          },
+          {
+            "title": ".toDzongkha",
+            "id": ""
+          },
+          {
+            "title": ".toEsperanto",
+            "id": ""
+          },
+          {
+            "title": ".toEstonian",
+            "id": ""
+          },
+          {
+            "title": ".toEwe",
+            "id": ""
+          },
+          {
+            "title": ".toFaroese",
+            "id": ""
+          },
+          {
+            "title": ".toFijian",
+            "id": ""
+          },
+          {
+            "title": ".toFilipino",
+            "id": ""
+          },
+          {
+            "title": ".toFinnish",
+            "id": ""
+          },
+          {
+            "title": ".toFon",
+            "id": ""
+          },
+          {
+            "title": ".toFrenchCanada",
+            "id": ""
+          },
+          {
+            "title": ".toFrisian",
+            "id": ""
+          },
+          {
+            "title": ".toFriulian",
+            "id": ""
+          },
+          {
+            "title": ".toFulani",
+            "id": ""
+          },
+          {
+            "title": ".toGa",
+            "id": ""
+          },
+          {
+            "title": ".toGalician",
+            "id": ""
+          },
+          {
+            "title": ".toGeorgian",
+            "id": ""
+          },
+          {
+            "title": ".toGreek",
+            "id": ""
+          },
+          {
+            "title": ".toGuarani",
+            "id": ""
+          },
+          {
+            "title": ".toGujarati",
+            "id": ""
+          },
+          {
+            "title": ".toHaitianCreole",
+            "id": ""
+          },
+          {
+            "title": ".toHakhaChin",
+            "id": ""
+          },
+          {
+            "title": ".toHausa",
+            "id": ""
+          },
+          {
+            "title": ".toHawaiian",
+            "id": ""
+          },
+          {
+            "title": ".toHebrew",
+            "id": ""
+          },
+          {
+            "title": ".toHebrew",
+            "id": ""
+          },
+          {
+            "title": ".toHiligaynon",
+            "id": ""
+          },
+          {
+            "title": ".toHmong",
+            "id": ""
+          },
+          {
+            "title": ".toHungarian",
+            "id": ""
+          },
+          {
+            "title": ".toHunsrik",
+            "id": ""
+          },
+          {
+            "title": ".toIban",
+            "id": ""
+          },
+          {
+            "title": ".toIcelandic",
+            "id": ""
+          },
+          {
+            "title": ".toIgbo",
+            "id": ""
+          },
+          {
+            "title": ".toIlocano",
+            "id": ""
+          },
+          {
+            "title": ".toInuktutLatin",
+            "id": ""
+          },
+          {
+            "title": ".toInuktutSyllabics",
+            "id": ""
+          },
+          {
+            "title": ".toIrish",
+            "id": ""
+          },
+          {
+            "title": ".toJamaicanPatois",
+            "id": ""
+          },
+          {
+            "title": ".toJavanese",
+            "id": ""
+          },
+          {
+            "title": ".toJingpo",
+            "id": ""
+          },
+          {
+            "title": ".toKalaallisut",
+            "id": ""
+          },
+          {
+            "title": ".toKannada",
+            "id": ""
+          },
+          {
+            "title": ".toKanuri",
+            "id": ""
+          },
+          {
+            "title": ".toKapampangan",
+            "id": ""
+          },
+          {
+            "title": ".toKazakh",
+            "id": ""
+          },
+          {
+            "title": ".toKhasi",
+            "id": ""
+          },
+          {
+            "title": ".toKhmer",
+            "id": ""
+          },
+          {
+            "title": ".toKiga",
+            "id": ""
+          },
+          {
+            "title": ".toKikongo",
+            "id": ""
+          },
+          {
+            "title": ".toKinyarwanda",
+            "id": ""
+          },
+          {
+            "title": ".toKituba",
+            "id": ""
+          },
+          {
+            "title": ".toKokborok",
+            "id": ""
+          },
+          {
+            "title": ".toKomi",
+            "id": ""
+          },
+          {
+            "title": ".toKonkani",
+            "id": ""
+          },
+          {
+            "title": ".toKrio",
+            "id": ""
+          },
+          {
+            "title": ".toKurdishKurmanji",
+            "id": ""
+          },
+          {
+            "title": ".toKurdishSorani",
+            "id": ""
+          },
+          {
+            "title": ".toKyrgyz",
+            "id": ""
+          },
+          {
+            "title": ".toLao",
+            "id": ""
+          },
+          {
+            "title": ".toLatgalian",
+            "id": ""
+          },
+          {
+            "title": ".toLatin",
+            "id": ""
+          },
+          {
+            "title": ".toLatvian",
+            "id": ""
+          },
+          {
+            "title": ".toLigurian",
+            "id": ""
+          },
+          {
+            "title": ".toLimburgish",
+            "id": ""
+          },
+          {
+            "title": ".toLingala",
+            "id": ""
+          },
+          {
+            "title": ".toLithuanian",
+            "id": ""
+          },
+          {
+            "title": ".toLombard",
+            "id": ""
+          },
+          {
+            "title": ".toLuganda",
+            "id": ""
+          },
+          {
+            "title": ".toLuo",
+            "id": ""
+          },
+          {
+            "title": ".toLuxembourgish",
+            "id": ""
+          },
+          {
+            "title": ".toMacedonian",
+            "id": ""
+          },
+          {
+            "title": ".toMadurese",
+            "id": ""
+          },
+          {
+            "title": ".toMaithili",
+            "id": ""
+          },
+          {
+            "title": ".toMakassar",
+            "id": ""
+          },
+          {
+            "title": ".toMalagasy",
+            "id": ""
+          },
+          {
+            "title": ".toMalayJawi",
+            "id": ""
+          },
+          {
+            "title": ".toMalayalam",
+            "id": ""
+          },
+          {
+            "title": ".toMaltese",
+            "id": ""
+          },
+          {
+            "title": ".toMam",
+            "id": ""
+          },
+          {
+            "title": ".toManx",
+            "id": ""
+          },
+          {
+            "title": ".toMaori",
+            "id": ""
+          },
+          {
+            "title": ".toMarshallese",
+            "id": ""
+          },
+          {
+            "title": ".toMarwadi",
+            "id": ""
+          },
+          {
+            "title": ".toMauritianCreole",
+            "id": ""
+          },
+          {
+            "title": ".toMeadowMari",
+            "id": ""
+          },
+          {
+            "title": ".toMeiteilonManipuri",
+            "id": ""
+          },
+          {
+            "title": ".toMinang",
+            "id": ""
+          },
+          {
+            "title": ".toMizo",
+            "id": ""
+          },
+          {
+            "title": ".toMongolian",
+            "id": ""
+          },
+          {
+            "title": ".toMyanmarBurmese",
+            "id": ""
+          },
+          {
+            "title": ".toNko",
+            "id": ""
+          },
+          {
+            "title": ".toNahuatlEasternHuasteca",
+            "id": ""
+          },
+          {
+            "title": ".toNdau",
+            "id": ""
+          },
+          {
+            "title": ".toNdebeleSouth",
+            "id": ""
+          },
+          {
+            "title": ".toNepalbhasaNewari",
+            "id": ""
+          },
+          {
+            "title": ".toNepali",
+            "id": ""
+          },
+          {
+            "title": ".toNorwegian",
+            "id": ""
+          },
+          {
+            "title": ".toNuer",
+            "id": ""
+          },
+          {
+            "title": ".toOccitan",
+            "id": ""
+          },
+          {
+            "title": ".toOdiaOriya",
+            "id": ""
+          },
+          {
+            "title": ".toOromo",
+            "id": ""
+          },
+          {
+            "title": ".toOssetian",
+            "id": ""
+          },
+          {
+            "title": ".toPangasinan",
+            "id": ""
+          },
+          {
+            "title": ".toPapiamento",
+            "id": ""
+          },
+          {
+            "title": ".toPashto",
+            "id": ""
+          },
+          {
+            "title": ".toPortuguesePortugal",
+            "id": ""
+          },
+          {
+            "title": ".toPunjabiShahmukhi",
+            "id": ""
+          },
+          {
+            "title": ".toQuechua",
+            "id": ""
+          },
+          {
+            "title": ".toQʼEqchiʼ",
+            "id": ""
+          },
+          {
+            "title": ".toRomani",
+            "id": ""
+          },
+          {
+            "title": ".toRomanian",
+            "id": ""
+          },
+          {
+            "title": ".toRundi",
+            "id": ""
+          },
+          {
+            "title": ".toSamiNorth",
+            "id": ""
+          },
+          {
+            "title": ".toSamoan",
+            "id": ""
+          },
+          {
+            "title": ".toSango",
+            "id": ""
+          },
+          {
+            "title": ".toSanskrit",
+            "id": ""
+          },
+          {
+            "title": ".toSantaliLatin",
+            "id": ""
+          },
+          {
+            "title": ".toSantaliOlChiki",
+            "id": ""
+          },
+          {
+            "title": ".toScotsGaelic",
+            "id": ""
+          },
+          {
+            "title": ".toSepedi",
+            "id": ""
+          },
+          {
+            "title": ".toSerbian",
+            "id": ""
+          },
+          {
+            "title": ".toSesotho",
+            "id": ""
+          },
+          {
+            "title": ".toSeychelloisCreole",
+            "id": ""
+          },
+          {
+            "title": ".toShan",
+            "id": ""
+          },
+          {
+            "title": ".toShona",
+            "id": ""
+          },
+          {
+            "title": ".toSicilian",
+            "id": ""
+          },
+          {
+            "title": ".toSilesian",
+            "id": ""
+          },
+          {
+            "title": ".toSindhi",
+            "id": ""
+          },
+          {
+            "title": ".toSinhala",
+            "id": ""
+          },
+          {
+            "title": ".toSlovak",
+            "id": ""
+          },
+          {
+            "title": ".toSlovenian",
+            "id": ""
+          },
+          {
+            "title": ".toSomali",
+            "id": ""
+          },
+          {
+            "title": ".toSundanese",
+            "id": ""
+          },
+          {
+            "title": ".toSusu",
+            "id": ""
+          },
+          {
+            "title": ".toSwahili",
+            "id": ""
+          },
+          {
+            "title": ".toSwati",
+            "id": ""
+          },
+          {
+            "title": ".toSwedish",
+            "id": ""
+          },
+          {
+            "title": ".toTahitian",
+            "id": ""
+          },
+          {
+            "title": ".toTajik",
+            "id": ""
+          },
+          {
+            "title": ".toTamazight",
+            "id": ""
+          },
+          {
+            "title": ".toTamazightTifinagh",
+            "id": ""
+          },
+          {
+            "title": ".toTatar",
+            "id": ""
+          },
+          {
+            "title": ".toTetum",
+            "id": ""
+          },
+          {
+            "title": ".toTibetan",
+            "id": ""
+          },
+          {
+            "title": ".toTigrinya",
+            "id": ""
+          },
+          {
+            "title": ".toTiv",
+            "id": ""
+          },
+          {
+            "title": ".toTokPisin",
+            "id": ""
+          },
+          {
+            "title": ".toTongan",
+            "id": ""
+          },
+          {
+            "title": ".toTshiluba",
+            "id": ""
+          },
+          {
+            "title": ".toTsonga",
+            "id": ""
+          },
+          {
+            "title": ".toTswana",
+            "id": ""
+          },
+          {
+            "title": ".toTulu",
+            "id": ""
+          },
+          {
+            "title": ".toTumbuka",
+            "id": ""
+          },
+          {
+            "title": ".toTurkmen",
+            "id": ""
+          },
+          {
+            "title": ".toTuvan",
+            "id": ""
+          },
+          {
+            "title": ".toTwi",
+            "id": ""
+          },
+          {
+            "title": ".toUdmurt",
+            "id": ""
+          },
+          {
+            "title": ".toUkrainian",
+            "id": ""
+          },
+          {
+            "title": ".toUyghur",
+            "id": ""
+          },
+          {
+            "title": ".toUzbek",
+            "id": ""
+          },
+          {
+            "title": ".toVenda",
+            "id": ""
+          },
+          {
+            "title": ".toVenetian",
+            "id": ""
+          },
+          {
+            "title": ".toWaray",
+            "id": ""
+          },
+          {
+            "title": ".toWelsh",
+            "id": ""
+          },
+          {
+            "title": ".toWolof",
+            "id": ""
+          },
+          {
+            "title": ".toXhosa",
+            "id": ""
+          },
+          {
+            "title": ".toYakut",
+            "id": ""
+          },
+          {
+            "title": ".toYiddish",
+            "id": ""
+          },
+          {
+            "title": ".toYoruba",
+            "id": ""
+          },
+          {
+            "title": ".toYucatecMaya",
+            "id": ""
+          },
+          {
+            "title": ".toZapotec",
+            "id": ""
+          },
+          {
+            "title": ".toZulu",
+            "id": ""
+          }
+        ]
+      }
+    ]
+  }
+]
